@@ -9,6 +9,28 @@ You are executing the `/add-skill` command. Create a new Claude Code skill.
 
 ## Workflow
 
+### 0. Present Plan
+
+Before doing anything, present the workflow and ask for approval.
+
+Tell the user the plan:
+```
+dk-add-skill will:
+  1. Ask what the skill should do (with a concrete example)
+  2. Confirm where the skill should live (standalone vs plugin)
+  3. Create the skill files with correct structure and metadata
+  4. Show how to invoke the new skill
+```
+
+Use `AskUserQuestion`:
+- Question: "Ready to create a new skill?"
+- Options:
+  - "Proceed" — start the workflow
+  - "Clear context & proceed" — exit gracefully; tell the user: "Run `/clear` to reset this session, then re-run `/dk-add-skill`."
+  - "Cancel" — exit silently
+
+---
+
 ### 1. Gather Requirements
 
 Ask: "What should this skill do? Include a concrete example."
