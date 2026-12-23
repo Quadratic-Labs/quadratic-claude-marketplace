@@ -6,14 +6,5 @@
   },
   "description": "A curated marketplace of Claude Code plugins for Quadratic",
   "version": "1.0.0",
-  "plugins": [
-    {
-      "name": "devkit",
-      "source": "./devkit"
-    },
-    {
-      "name": "anchors",
-      "source": "./anchors"
-    }
-  ]
+  "plugins": []
 }
